@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Search Employee</title>
+</head>
+
+<body>
+
+<h1>Search Employee</h1>
+
+<form method="POST">
+
+<input type="number" name="id" placeholder="Employee ID">
+
+<button type="submit">
+Search
+</button>
+
+</form>
+
+
+{% if employee %}
+
+<h2>Employee Found</h2>
+
+<p>ID: {{ employee[0] }}</p>
+<p>Name: {{ employee[1] }}</p>
+<p>Age: {{ employee[2] }}</p>
+<p>Department: {{ employee[3] }}</p>
+<p>Position: {{ employee[4] }}</p>
+<p>Salary: {{ employee[5] }}</p>
+<p>Phone: {{ employee[6] }}</p>
+<p>Email: {{ employee[7] }}</p>
+
+{% endif %}
+
+
+<br>
+<a href="/">Back</a>
+
+</body>
+</html>
